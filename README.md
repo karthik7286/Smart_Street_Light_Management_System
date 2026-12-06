@@ -146,32 +146,7 @@ The project follows this basic architecture:
 - Cloud-based data storage.
 - Solar-powered street lighting.
 
-## 📁 Project Structure
 
-```text
-Smart_Street_Light_Management_System/
-│
-├── hardware/
-│   ├── esp32_code/
-│   └── circuit_diagram/
-│
-├── backend/
-│   ├── manage.py
-│   └── requirements.txt
-│
-├── frontend/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-│
-├── screenshots/
-│
-├── documentation/
-│
-└── README.md
-```
-
-*Note: This is a suggested folder structure. Adjust it according to the actual files in your repository.*
 
 ## 🎓 Project Information
 
@@ -184,6 +159,18 @@ Smart_Street_Light_Management_System/
 **Controller:** ESP32
 
 **Sensors:** LDR and PIR
+
+## 👥 Team Members
+
+This project was developed by the following team members:
+
+1. **Kypa Karthik Reddy**
+2. **L Yoga Deepika**
+3. **L Meghanatha Sai**
+4. **M Paul**
+5. **M Ram Charan**
+
+**Project Guide**:**MR.T. Nirajan Babu**
 
 ## 👨‍💻 Conclusion
 
