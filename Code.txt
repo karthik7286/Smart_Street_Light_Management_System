@@ -1,0 +1,39 @@
+// Smart Street Light Management System
+// LDR + PIR Motion Sensor + LED
+#define LDR_PIN 34
+#define PIR_PIN 27
+#define LED_PIN 25
+const int DAY_THRESHOLD = 2500; // Adjust after calibration
+void setup() {
+Serial.begin(115200);
+pinMode(PIR_PIN, INPUT);
+pinMode(LED_PIN, OUTPUT);
+SMART STREET LIGHT MANAGEMENT SYSTEM | SOFTWARE ENGINEERING PROJECT
+Academic Project Report
+Serial.println("Smart Street Light System Started");
+}
+void loop() {
+int ldrValue = analogRead(LDR_PIN);
+int motion = digitalRead(PIR_PIN);
+Serial.print("LDR: ");
+Serial.print(ldrValue);
+Serial.print(" Motion: ");
+Serial.println(motion);
+// Daytime
+if (ldrValue > DAY_THRESHOLD) {
+analogWrite(LED_PIN, 0);
+Serial.println("DAY MODE - Light OFF");
+}
+// Nighttime
+else {
+if (motion == HIGH) {
+analogWrite(LED_PIN, 255); // Full brightness
+Serial.println("NIGHT + MOTION - Full Brightness");
+}
+else {
+analogWrite(LED_PIN, 80); // Dim mode
+Serial.println("NIGHT - Dim Mode");
+}
+}
+delay(2000);
+}
